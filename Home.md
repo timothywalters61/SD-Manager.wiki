@@ -5,3 +5,5 @@
 [Outline of Project UI](https://github.com/timothywalters61/SD-Manager/blob/master/Scrum%20Project%20Documentation/Outline%20Of%20Application%20UI.pdf)
 
 [Project Documentation](https://github.com/timothywalters61/SD-Manager/blob/master/Scrum%20Project%20Documentation/Project%20Documentation.pdf)
+
+[Sequence Diagram (Architecture)](https://github.com/timothywalters61/SD-Manager/blob/master/Scrum%20Project%20Documentation/SequenceDiagram%20(2).png) 
