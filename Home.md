@@ -6,6 +6,6 @@
 
 [Project Documentation](https://github.com/timothywalters61/SD-Manager/blob/master/Scrum%20Project%20Documentation/Project%20Documentation.pdf)
 
-[Sequence Diagram (Architecture)](https://github.com/timothywalters61/SD-Manager/blob/master/Scrum%20Project%20Documentation/SequenceDiagram%20(2).png) 
+[Sequence Diagram (Architecture)](https://github.com/timothywalters61/SD-Manager/blob/master/Scrum%20Project%20Documentation/SequenceDiagram%20(2)%20(4).png) 
 
-[Activity Diagram (Architecture)](https://github.com/timothywalters61/SD-Manager/blob/master/Scrum%20Project%20Documentation/Untitled%20Diagram.jpg)
+[Activity Diagram (Architecture)](https://github.com/timothywalters61/SD-Manager/blob/master/Scrum%20Project%20Documentation/ActivityDiagram.png)
