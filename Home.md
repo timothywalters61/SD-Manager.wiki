@@ -4,7 +4,7 @@ Documentation:
 
 [Outline of Project UI](https://github.com/timothywalters61/SD-Manager/blob/master/Scrum%20Project%20Documentation/Outline%20Of%20Application%20UI.pdf)
 
-[Project Documentation](https://github.com/timothywalters61/SD-Manager/blob/master/Scrum%20Project%20Documentation/Project%20Documentation.pdf)
+[Project Documentation](https://github.com/timothywalters61/SD-Manager/blob/master/Scrum%20Project%20Documentation/Software%20Design%20Project%20Documentation%202020.pdf)
 
 
 Architecture Diagrams:
