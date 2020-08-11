@@ -1,6 +1,6 @@
 [Getting Started](https://github.com/timothywalters61/SD-Manager/wiki/Getting-Started)
 
-Documentation
+Documentation:
 
 [Outline of Project UI](https://github.com/timothywalters61/SD-Manager/blob/master/Scrum%20Project%20Documentation/Outline%20Of%20Application%20UI.pdf)
 
