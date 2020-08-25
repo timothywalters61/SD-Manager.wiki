@@ -11,6 +11,6 @@ Architecture Diagrams:
 
 Logical , Physical and Development Views + Use-case Diagram : [SD Manager Architecture Diagrams](https://github.com/timothywalters61/SD-Manager/blob/master/Scrum%20Project%20Documentation/SDManagerArcitectureUpdated.pdf)
 
-Process View : [Sequence Diagram (Architecture)](https://github.com/timothywalters61/SD-Manager/blob/master/Scrum%20Project%20Documentation/SequenceDiagram%20(2)%20(4).png) 
-[Activity Diagram (Architecture)](https://github.com/timothywalters61/SD-Manager/blob/master/Scrum%20Project%20Documentation/ActivityDiagram.png)
+Process View : [Sequence Diagram (Architecture)](https://github.com/timothywalters61/SD-Manager/blob/master/Scrum%20Project%20Documentation/SequenceDiagram%20(2)%20(4)%20(1).png) 
+[Activity Diagram (Architecture)](https://github.com/timothywalters61/SD-Manager/blob/master/Scrum%20Project%20Documentation/ActivityDiagram%20(recent).png)
 
