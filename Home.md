@@ -9,7 +9,7 @@ Documentation:
 
 Architecture Diagrams:
 
-Logical , Physical and Development Views + Use-case Diagram : [SD Manager Architecture Diagrams](https://github.com/timothywalters61/SD-Manager/blob/master/Scrum%20Project%20Documentation/FinalSprintDiagrams.pdf)
+Logical , Physical and Development Views + Use-case Diagram : [SD Manager Architecture Diagrams](https://github.com/timothywalters61/SD-Manager/blob/master/Scrum%20Project%20Documentation/Sprint%209%20SDManagerArchitectureDiagram.pdf)
 
 Process View : 
 [Sequence Diagram](https://github.com/timothywalters61/SD-Manager/blob/master/Scrum%20Project%20Documentation/Sequence%20Diagram%20Sprint%209.png)
